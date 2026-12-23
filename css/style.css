@@ -1,0 +1,70 @@
+/* Layout idea: the hero is the blue ribbon from the app icon, hanging over a yellow page top. */
+:root {
+  color-scheme: light;
+  --ribbon: #245fd6;
+  --ribbon-deep: #1f4688;
+  --pin: #fbdc74;
+  --paper: #f8f9fc;
+  --ink: #18233a;
+  --muted: #55617a;
+  --line: #d6dcea;
+  --link: #1f56c4;
+  --display: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #111827;
+    --ink: #e8edf8;
+    --muted: #a5b1c9;
+    --line: #2d3953;
+    --link: #8db4ff;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--body); }
+img { max-width: 100%; height: auto; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; }
+h2 { font-size: 1.75rem; margin: 0 0 1rem; }
+h3 { font-size: 1.125rem; margin: 0 0 .25rem; }
+.wrap { width: min(100% - 2.5rem, 60rem); margin-inline: auto; }
+
+/* Hero */
+.hero { background: linear-gradient(var(--pin) 65%, var(--paper) 65%); }
+.ribbon {
+  width: min(100% - 2.5rem, 46rem); margin-inline: auto;
+  padding: 3rem clamp(1.5rem, 6vw, 4rem) 8rem;
+  background: linear-gradient(var(--ribbon-deep), var(--ribbon) 60%); color: #fff;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 5rem), 0 100%);
+  text-align: center;
+}
+.ribbon h1 { font-size: clamp(2.25rem, 8vw, 4rem); margin: 1rem 0 .5rem; }
+.ribbon p { margin: 0 auto 1.25rem; max-width: 32rem; font-size: 1.1875rem; }
+.ribbon a { color: inherit; }
+.ribbon .tagline { font-family: var(--display); font-size: 1.375rem; color: var(--pin); }
+.ribbon .button { display: inline-block; padding: .75rem 1.5rem; border-radius: .75rem; background: var(--pin); color: #18233a; font: 600 1.125rem var(--display); text-decoration: none; }
+.ribbon .button:hover { background: #fff; }
+.ribbon .button:focus-visible { outline-color: #fff; border-radius: .75rem; }
+.ribbon .note { font-size: 1rem; margin-bottom: 0; }
+
+/* Landing sections */
+.section { padding-block: 3rem; }
+.section + .section { border-top: 1px solid var(--line); }
+.section p { max-width: 65ch; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem 3rem; }
+.features p { margin: 0; color: var(--muted); }
+
+/* Text pages */
+.bar { background: var(--ribbon-deep); }
+.bar a { display: inline-flex; align-items: center; gap: .625rem; padding-block: .75rem; color: #fff; font: 600 1.125rem var(--display); text-decoration: none; }
+.text { max-width: 42rem; padding-block: 2.5rem 4rem; }
+.text h1 { font-size: 2.5rem; margin: 0 0 1rem; }
+.text h2 { font-size: 1.375rem; margin: 2.25rem 0 .5rem; }
+.text li { margin-bottom: .5rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 2rem; font-size: .875rem; color: var(--muted); }
+footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+footer p { max-width: 65ch; margin: 1rem 0 0; }
