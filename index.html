@@ -10,21 +10,27 @@
   <meta property="og:description" content="A native macOS client for Pinboard. Two-way sync, offline access and PDF archives of the pages you save.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bookmarklist.app/">
-  <meta property="og:image" content="https://bookmarklist.app/images/icon.png">
-  <link rel="icon" href="/images/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="stylesheet" href="/css/style.css">
+  <meta property="og:image" content="https://bookmarklist.app/images/icon.png?v=2">
+  <link rel="icon" href="/images/favicon.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="/css/style.css?v=2">
 </head>
 <body>
 <main>
   <div class="hero">
     <div class="ribbon">
-      <img src="/images/icon.png" width="144" height="144" alt="Bookmarklist app icon: a yellow pushpin on a blue ribbon">
-      <h1>Bookmarklist</h1>
-      <p class="tagline">Your bookmarks’ future is assured</p>
-      <p>A native Mac app for <a href="https://pinboard.in">Pinboard</a>. Your bookmarks sync in both directions, and you can work with them offline.</p>
-      <p><a class="button" href="mailto:hello@cocoa.productions?subject=Bookmarklist%20TestFlight&amp;body=Hi%2C%20please%20add%20me%20to%20the%20waiting%20list%20for%20the%20Bookmarklist%20beta.">Join waiting list (TestFlight)</a></p>
-      <p class="note">Requires macOS 27.</p>
+      <div class="ribbon-body">
+        <img src="/images/icon.png?v=2" width="128" height="128" alt="Bookmarklist app icon: a dark pushpin on a yellow bookmark ribbon, over a blue background">
+        <h1>Bookmarklist</h1>
+        <p class="tagline">Your bookmarks’ future is assured</p>
+        <p>A native Mac app for <a href="https://pinboard.in">Pinboard</a>. Your bookmarks sync in both directions, and you can work with them offline.</p>
+        <p><a class="button" href="mailto:hello@cocoa.productions?subject=Bookmarklist%20TestFlight&amp;body=Hi%2C%20please%20add%20me%20to%20the%20waiting%20list%20for%20the%20Bookmarklist%20beta.">Join waiting list (TestFlight)</a></p>
+        <p class="note">Requires macOS 27.</p>
+      </div>
+      <!-- Bottom of ribbon.svg from the app icon, same curves -->
+      <svg class="ribbon-tail" viewBox="415 570 450 120" aria-hidden="true">
+        <path d="M415,570 L865,570 L865,651.146693 C865,684.283929 823.913043,700.852547 794.565217,679.313344 L661.521739,583.215359 C648.804348,574.102619 631.195652,574.102619 618.478261,583.215359 L485.434783,679.313344 C456.086957,700.852547 415,684.283929 415,651.146693 Z"/>
+      </svg>
     </div>
   </div>
   <section class="section wrap">
